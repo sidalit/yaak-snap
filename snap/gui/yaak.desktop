@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Yaak
+Comment=Play with APIs, intuitively
+Exec=yaak
+Icon=${SNAP}/meta/gui/yaak.png
+Terminal=false
+Type=Application
+Categories=Development;
+StartupWMClass=yaak-app-client
