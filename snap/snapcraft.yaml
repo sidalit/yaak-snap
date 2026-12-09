@@ -53,6 +53,7 @@ apps:
       - home
       - network
       - network-bind
+      - network-status
       - password-manager-service
       - removable-media
       - ssh-keys
