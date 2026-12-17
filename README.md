@@ -74,7 +74,7 @@ snapcraft pack
 ## Support
 
 - **Installation or snap issues:** [open a packaging issue](https://github.com/sidalit/yaak-snap/issues).
-- **Application bugs:** [report them upstream](https://github.com/mountain-loop/yaak/issues).
+- **Application bugs:** [report them upstream](https://yaak.app/feedback).
 
 ## License
 
